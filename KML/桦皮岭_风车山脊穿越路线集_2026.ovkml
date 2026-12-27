@@ -47,9 +47,13 @@
         <Placemark>
           <name>H1 起点·桦皮岭收费站/草原天路东口</name>
           <description>草原天路东端门户，周边有小超市可简补，由此南切进入桦皮岭风车巡检土路环线。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -66,12 +70,16 @@
         <Placemark>
           <name>H2 桦皮岭主峰地标（海拔2,128.7m）</name>
           <description>草原天路最高峰附近，云雾松林与大风车同框；冬春积雪极厚严禁单车进野路。</description>
+          <OvAttr>
+            <OvIcon>188</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
-              <scale>0.8</scale>
+              <color>ff0d0eff</color>
+              <scale>1.0</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -85,9 +93,13 @@
         <Placemark>
           <name>H3 🔀东脊风车支线岔口</name>
           <description>由此向东延伸3.5km纯非铺装山脊风车土路，视野开阔。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -104,9 +116,13 @@
         <Placemark>
           <name>H4 东脊风车观景折返点</name>
           <description>东脊大风车群尽头观景台，注意严禁碾压风车下草甸。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -144,9 +160,13 @@
         <Placemark>
           <name>E1 7.8km纯非铺装风车线西口</name>
           <description>切入一段7.8km明确标注为unpaved的高山风车土路，注意观察前方路况与风电道闸。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -163,6 +183,10 @@
         <Placemark>
           <name>E2 ⚠️极陡碎石下坡预警（实测47.8%短坡/39.3%连续坡）</name>
           <description>全线最高危点！实测400m急降173m(39.3%)！干地必须4L低挡发动机制动缓降；雨后泥滑或冬季冰雪严禁硬下，立刻折返绕行！</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -182,9 +206,13 @@
         <Placemark>
           <name>E3 终点·独石口西侧出口（衔接老掌沟方向）</name>
           <description>东侧约10km即独石口卫城与冰山梁景区，向东北沿草原天路东线可无缝串联老掌沟。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -221,11 +249,15 @@
         <Placemark>
           <name>S1 桦皮岭西侧天路岔口</name>
           <description>由草原天路东段南切崇礼山谷乡土路，避开景区主干拥堵。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00cc33</color>
+              <color>ffff44cc</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -240,9 +272,13 @@
         <Placemark>
           <name>S2 崇礼沟谷南出口（往崇礼城区满油/住宿）</name>
           <description>南下紧邻崇礼城区，加油、修车、食宿配套最全，适合作为老掌沟+桦皮岭连穿的大本营。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>

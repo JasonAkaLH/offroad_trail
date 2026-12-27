@@ -37,9 +37,13 @@
         <Placemark>
           <name>01 起点·多伦县城（满油/修车/物资大本营）</name>
           <description>古墓线西端总大本营。进山前务必加满油、检查四驱/绞盘/胎压表/气泵/脱困板，并打听最新古墓线合规入口与防火政策。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -56,9 +60,13 @@
         <Placemark>
           <name>02 蔡木山乡（元白城子遗址·南北线分岔）</name>
           <description>多伦古墓线核心门户！往北走G1蛇皮河穿沙主线，往东走G2铁公泡子辽墓群与青龙背牧场线；西北侧即元代白城子古城遗址。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -75,6 +83,10 @@
         <Placemark>
           <name>04 ⚠️蛇皮河（地下森林泥地河道/交叉轴难点）</name>
           <description>多伦古墓线标志性硬核难点！包含地下森林林间穿越、泥地河道与深炮弹坑，雨后极易陷泥、冬季冰壳暗坑多，务必先探底再切4L慢过；过河后向东北进入26km纯穿沙段。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -94,6 +106,10 @@
         <Placemark>
           <name>05 ⚠️沙地腹地北折点（26km穿沙核心区）</name>
           <description>浑善达克沙地无信号腹地！严禁单车独行、严禁半坡停车，保持胎压1.2–1.4 bar匀速过沙梁；冬季风吹雪极易埋路，紧盯奥维偏航提醒。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -113,9 +129,13 @@
         <Placemark>
           <name>06 🔀沙坑南（G1北线与G3中线汇合口）</name>
           <description>浑善达克沙地重要交叉点（北侧约5km即沙坑村），G1与G3在此汇合向东冲刺18km纯沙地前往五彩山。</description>
+          <OvAttr>
+            <OvIcon>141</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/square.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -132,12 +152,16 @@
         <Placemark>
           <name>09 ⚠️五彩山西穿沙出口（沙梁陡坡段）</name>
           <description>G1北线与G2南线东端汇合出口！周边沙梁起伏较大（实测400m平均坡7.6%），穿出后正式进入乌兰布统西侧草原。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
-              <scale>0.9</scale>
+              <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -151,9 +175,13 @@
         <Placemark>
           <name>10 终点·五彩山（乌兰布统西入口·补气衔接）</name>
           <description>古墓线东端收官地标！无缝衔接你已导入的《乌兰布统_盘龙峡谷_浑善达克沙地南缘》与《将军泡子环线》；上柏油路前把胎压打回2.4–2.5 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -192,9 +220,13 @@
         <Placemark>
           <name>07 铁公泡子（小王力沟辽代古墓群核心区）</name>
           <description>G2南线核心人文地标！蔡木山乡铁公泡子村小王力沟曾出土重要辽代墓葬群（“古墓线”得名渊源之一）；请文明观览、严禁驶入文保区或破坏草场。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -211,9 +243,13 @@
         <Placemark>
           <name>08 青龙背村（青龙背牧场·东段进沙前休整）</name>
           <description>G2南线重要牧场村落，减速礼让牛羊与牧民围栏；出村向北切入青龙背北沙地通道前，把胎压放到1.3–1.4 bar。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -230,9 +266,13 @@
         <Placemark>
           <name>11 周边参考·多伦湖景区（滦河源湿地）</name>
           <description>经典备选热身打卡点（多伦县东南约16km），湖光沙丘结合，适合作为整趟穿越的前置或收官休整点。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -270,9 +310,13 @@
         <Placemark>
           <name>03 🔀蔡木山北·G3纯穿沙切入口</name>
           <description>由此向东北切入G3线（36.6km 100%纯非铺装沙地古墓道），雨季蛇皮河涨水泥泞时可作为纯穿沙绕行线；进沙先放气至1.2-1.4 bar。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>

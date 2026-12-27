@@ -12,12 +12,17 @@ routes render cleanly with hidden labels and zero coordinate drift.
 - Do **not** pre-apply GCJ-02 shift unless the user explicitly asks for a GCJ-02 version
   for an uncalibrated domestic basemap.
 
-## 2. Hidden Map Labels (方式 A — Clutter-Free Icons)
+## 2. Hidden Map Labels (方式 A — Clutter-Free Icons) & OvitalMap Native Icon System
 - **Never** include `<OvAttr><OvShowName>1</OvShowName></OvAttr>` (and omit `<OvShowName>`
   entirely).
-- Put `<Style>` **inline** inside each `<Placemark>` (avoid relying on `<styleUrl>` for
+- Include `<OvAttr><OvIcon>ID</OvIcon><OvIconNum>0</OvIconNum></OvAttr>` alongside an
+  inline `<Style>` inside each Point `<Placemark>` (never rely on `<styleUrl>` for
   `LabelStyle`), using OvitalMap's exact hidden-label signature:
   ```xml
+  <OvAttr>
+    <OvIcon>174</OvIcon>
+    <OvIconNum>0</OvIconNum>
+  </OvAttr>
   <Style>
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -30,7 +35,31 @@ routes render cleanly with hidden labels and zero coordinate drift.
     </LabelStyle>
   </Style>
   ```
-- Recommended icon scales: `0.8` for standard waypoints, `0.9` for red `⚠️` hazard stars.
+- **Standard Project `OvIcon` Taxonomy** (verified against user's macOS OMapQT exports):
+  | Category | `OvIcon` | KML `<href>` | Default `<color>` | Scale |
+  | :--- | :---: | :--- | :---: | :---: |
+  | 起点 / 出发集结 (`start`) | `63` | `shapes/horsebackriding.png` | `ff00cc33` | `0.8` |
+  | 终点 / 收官出口 (`end`) | `119` | `shapes/sunny.png` | `ff00cc33` | `0.8` |
+  | 正式住宿 / 大本营 (`stay`) | `71` | `shapes/ranger_station.png` | `ff00cc33` | `0.8` |
+  | 备选住宿 / 营地 (`camp`) | `70` | `shapes/campfire.png` | `ff00cc33` | `0.8` |
+  | 放气点 / 野路入口 (`deflate`) | `72` | `shapes/poi.png` | `ff00aaff` | `0.8` |
+  | 午饭 / 餐饮补给 (`dining`) | `76` | `shapes/dining.png` | `ff00cc33` | `0.8` |
+  | 隧道 (`tunnel`) | `84` | `shapes/subway.png` | `ff00ddff` | `0.8` |
+  | 停车场 / 停车路口 (`parking`) | `87` | `shapes/parking_lot.png` | `ff00cc33` | `0.8` |
+  | 观景台 / 景点地标 (`scenic`) | `88` | `shapes/flag.png` | `ffffaa00` | `0.8` |
+  | 游客中心 / 售票处 (`info`) | `89` | `shapes/info.png` | `ffffaa00` | `0.8` |
+  | 湖泊 / 江湾水景 (`water`) | `93` | `shapes/water.png` | `ffffaa00` | `0.8` |
+  | 湿地 / 森林公园 / 林场 (`park`) | `69` | `shapes/parks.png` | `ffffaa00` | `0.8` |
+  | 检查站 / 警务站 / 管理站 (`police`) | `102` | `shapes/police.png` | `ff00aaff` | `0.8` |
+  | 警示 / 修路 / 等待点 (`warn`) | `124` | `shapes/caution.png` | `ff00aaff` | `0.8` |
+  | 分岔口 / 切出点 (`junction`) | `140` | `shapes/open-diamond.png` | `ffff44cc` | `0.8` |
+  | 汇合口 / 接回原线 (`merge`) | `141` | `shapes/square.png` | `ffff44cc` | `0.8` |
+  | 高危垭口 / 极陡坡 / 湿沟 (`danger`) | `174` | `paddle/red-stars.png` | `ff2233ff` | `0.9` |
+  | 大城镇 / 县城枢纽 (`city`) | `182` | `pushpin/ylw-pushpin.png` | `ff00cc33` | `0.8` |
+  | 寺院 / 教堂 (`temple`) | `185` | `pushpin/ylw-pushpin.png` | `ffffaa00` | `0.8` |
+  | 村庄 / 小镇补给 (`village`) | `186` | `pushpin/ylw-pushpin.png` | `ff00aaff` | `0.8` |
+  | 大桥 (`bridge`) | `187` | `pushpin/ylw-pushpin.png` | `ff00ddff` | `0.8` |
+  | 主峰 / 山峰地标 (`peak`) | `188` | `pushpin/ylw-pushpin.png` | `ff0d0eff` | `1.0` |
 
 ## 3. Track Styling (KML `aabbggrr` Color Order)
 Remember KML colors are **Alpha-Blue-Green-Red (`aabbggrr`)**, not RGB:

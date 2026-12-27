@@ -33,9 +33,13 @@
         <Placemark>
           <name>L1 起点·老掌沟口（大脚丫/放气集结点）</name>
           <description>经典老掌沟进沟口（近大脚丫巨石）。进沟前检查当天防火卡口政策，KO2放气至1.5–1.6 bar，切4H，严禁单车进沟。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -52,9 +56,13 @@
         <Placemark>
           <name>L2 老掌沟村（补给/打听路况点）</name>
           <description>沟口附近村落，可打听当天主河道水位与好汉坡通行状况。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -71,6 +79,10 @@
         <Placemark>
           <name>L3 ⚠️好汉坡底（切4L+锁差速锁集结点）</name>
           <description>老掌沟灵魂关卡起点！提前切换4L低速四驱+锁后锁，观察车辙选线，保持稳油一口气登顶，严禁半坡停车。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -90,6 +102,10 @@
         <Placemark>
           <name>L4 ⚠️好汉坡顶（实测36.8%短陡坡·海拔1,963m）</name>
           <description>好汉坡坡顶！400m连续爬升117m(25.5%)、局部200m高达36.8%。登顶后检查油温水温，切忌压坏周边草甸。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -109,9 +125,13 @@
         <Placemark>
           <name>L5 ⚠️东坡25.9%连续陡降段</name>
           <description>沟顶向东下坡段存在25.9%连续碎石坡，挂4L发动机制动慢降。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -128,9 +148,13 @@
         <Placemark>
           <name>L6 沟顶高山草甸北口（海拔最高2,161m）</name>
           <description>老掌沟穿越路主线北口，视野绝佳，严禁随意下道碾压高山草甸。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -147,9 +171,13 @@
         <Placemark>
           <name>L7 终点·东出丰宁大滩方向出口</name>
           <description>汇入通往丰宁大滩镇/坝上的乡道，上柏油前记得将胎压补回2.4–2.5 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -187,9 +215,13 @@
         <Placemark>
           <name>W1 🔀沟顶西岔口（切入10.8km纯野路）</name>
           <description>翻越好汉坡北上约2.8km处向西北分岔，切入10.8km纯非铺装山脊野路直出草原天路东线。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -206,9 +238,13 @@
         <Placemark>
           <name>W2 终点·草原天路(东线)汇入口（补气点）</name>
           <description>100%纯非铺装线终点，无缝汇入草原天路东线（可向西接独石口/冰山梁/桦皮岭），上柏油路补气至2.4 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>

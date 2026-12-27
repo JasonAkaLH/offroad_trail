@@ -41,9 +41,13 @@
         <Placemark>
           <name>L1 起终点·棋盘梁村天主教堂前山路口（右拐上山/放气充气）</name>
           <description>km 0.0 / 34.8｜海拔1,633m。沿太棋路行至棋盘梁村天主教堂前方约100m右拐直接进此山路口（距京礼高速太子城收费站仅约200m）。出发前满油、KO2放气至1.6–1.8 bar、科曼减震调软2–3格；环线返抵此处上柏油前补气回2.4–2.5 bar、切回2H。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -60,9 +64,13 @@
         <Placemark>
           <name>L2 ⚠️棋盘梁村前共用坡道（去km0.6爬+16% / 返km34.3降-15.5%）</name>
           <description>km 0.6(去程爬坡) / km 34.3(返程下坡)｜海拔1,666m↔1,700m。进出棋盘梁村的首尾碎石土坡（最大约15.5%–16%），免去绕行收费站后山-22.3%陡坎，返程切4L缓降轻松出山。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -79,9 +87,13 @@
         <Placemark>
           <name>L3 🔀南端双脊分岔（去km2.4左切西脊 / 返km32.4自新洞坑汇回）</name>
           <description>km 2.4(去程) / km 32.4(返程)｜海拔约1,777m。顺时针环线南端分合口：去程在此左(西北)拐切入西脊纯林道爬坡，返程从东侧新洞坑方向汇回此处下山回棋盘梁村。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -98,6 +110,10 @@
         <Placemark>
           <name>L4 ⚠️去程·西南坡+22.7%窄林道陡爬</name>
           <description>km 4.0｜海拔1,906m→1,984m。全线最陡爬坡段（220m短坡+22.7%、440m持续+17.7%），纯track窄林道。切4L稳油匀速攀爬、避尖锐碎石；顺时针走法把此处全转为可控上坡。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -117,9 +133,13 @@
         <Placemark>
           <name>L5 去程·西脊风车制高点（2,112m·群山全景）</name>
           <description>km 9.8｜海拔2,112m，整条大环线最高点！360°开阔视野，东望下午返程要走的古长城东主脊，西瞰崇礼群山。山顶风大注意车门，严禁下道压草甸。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -136,9 +156,13 @@
         <Placemark>
           <name>L6 🔀去程·东马线(Y101)300m快撤口</name>
           <description>km 10.6｜海拔约2,055m。0m无缝衔接「02 中段应急撤离线」，向西北沿300m短道即达铺装二级路东马线(Y101)。若前半程遇突降雷雨、大雾或车况不适，可由此第一时间无痛下撤。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -155,9 +179,13 @@
         <Placemark>
           <name>L7 🔀长城岭西分岔（去km12.0下边墙底 / 返km19.2切东主脊）</name>
           <description>km 12.0(去程) / km 19.2(返程)｜海拔约2,040m。在此直行向北下坡3.57km去边墙底村打卡，爬回此处后左(东)切入东主脊返程；若当天想省去7.1km进出村路，也可在km12.0直接右转走27.6km精简环。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -174,9 +202,13 @@
         <Placemark>
           <name>L8 ⚠️边墙底进出村陡坡（去km12.8降-15.9% / 返km18.4爬+16%）</name>
           <description>km 12.8(去程下坡) / km 18.4(返程上坡)｜海拔约1,963m↔2,030m。长城岭↔边墙底村主坡道（全线最大下坡仅-15.9%，440m持续-15.2%）。去程4L发动机制动缓降，返程匀速攀爬注意对向来车。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -193,9 +225,13 @@
         <Placemark>
           <name>L9 折返休整点·边墙底村口（km15.6打卡/限高与卡口核实）</name>
           <description>km 15.6｜海拔1,720m。大环线半程折返打卡点（崇礼白旗乡边墙底村，接马驿线/Y101）。可在村口安全空地休整吃路餐、检查轮胎底盘；留意村口2.2–2.5m限高杆与防火检查站，休整后原路爬回3.57km切入东主脊返程。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -212,12 +248,16 @@
         <Placemark>
           <name>L10 返程·长城岭主峰观景（2,118m·西望长城岭雪场）</name>
           <description>km 19.6｜紧邻长城岭主峰(2,118m，西侧600m为长城岭滑雪场)。正式踏上返程东主脊精华段，高山草甸与风车阵连绵展开；前方km20.9东北垭口有440m持续+15.9%爬升。</description>
+          <OvAttr>
+            <OvIcon>188</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
-              <scale>0.8</scale>
+              <color>ff0d0eff</color>
+              <scale>1.0</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -231,9 +271,13 @@
         <Placemark>
           <name>L11 🔀返程·2,110m高点＆东马线撤离岔口</name>
           <description>km 21.9｜海拔2,104m。0m无缝衔接「02 中段应急撤离线(2.32km)」，返程中段若天气突变或需提前结束，可向西横切2.3km直接驶上东马线(Y101)柏油路。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -250,9 +294,13 @@
         <Placemark>
           <name>L12 返程·古长城贴壁4m＆64座风车脊</name>
           <description>km 25.7｜海拔约2,040m。大环线视觉最高潮！轨迹距北齐/明代石垒古长城墙体仅约4m，1.5km内密布64台风力发电机。午后顺/侧光出片极佳；严禁碾压攀爬长城与草甸，避让风电运维车。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -269,6 +317,10 @@
         <Placemark>
           <name>L13 ⚠️返程·棋盘梁东+19.5%陡爬（2,132m主峰侧）</name>
           <description>km 26.6｜海拔2,041m→2,084m。返程东脊最陡爬坡段（220m实测+19.5%），紧邻棋盘梁主峰(2,132m)。碎石较多，提前选线切4L防打滑刨坑。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -288,9 +340,13 @@
         <Placemark>
           <name>L14 返程·新洞坑山谷盆地（崇礼168经典CP点）</name>
           <description>km 30.8｜海拔约1,834m。崇礼168超级越野赛经典补给山谷，林草开阔风小，适合最后一次歇脚；前方约4km顺主路直接回到棋盘梁村天主教堂前山路口闭环。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -327,9 +383,13 @@
         <Placemark>
           <name>B1 🔀东脊2,104m撤离起点（无缝接01环线返程km21.9）</name>
           <description>km 0.0｜海拔2,104m。与01顺时针大环线返程东脊km21.9处0m无缝交汇，遇恶劣天气或路况受阻时由此向西撤离。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -346,9 +406,13 @@
         <Placemark>
           <name>B2 🔀西脊交汇三岔口（无缝接01环线去程km10.6）</name>
           <description>km 2.0｜海拔约2,055m。与01顺时针大环线去程西脊km10.6处0m无缝交汇，向前仅300m即汇入东马线铺装公路。</description>
+          <OvAttr>
+            <OvIcon>141</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/square.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -365,9 +429,13 @@
         <Placemark>
           <name>B3 出口·东马线(Y101)铺装公路（北往桦皮岭/南往崇礼）</name>
           <description>km 2.3｜海拔2,043m。汇入东马线(101乡道)二级铺装路，上柏油前将KO2补气回2.4–2.5 bar。右转(北)约4km到长城岭滑雪场并可远赴桦皮岭，左转(南)直通崇礼城区/太子城。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>

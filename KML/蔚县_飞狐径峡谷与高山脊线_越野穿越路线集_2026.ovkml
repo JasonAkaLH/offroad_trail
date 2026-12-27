@@ -48,9 +48,13 @@
         <Placemark>
           <name>F1 起点·飞狐径西口（蔚县南进沟/放气点）</name>
           <description>从蔚县县城满油南下至此进沟。KO2放气至1.6–1.7 bar，核实防火期卡口状态，严禁单车或雷雨天进峡谷。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -67,6 +71,10 @@
         <Placemark>
           <name>F2 ⚠️峡谷中段36.8%短陡碎石坡</name>
           <description>实测250m坡度36.8% / 500m连续坡20.6%！提前切4L控速慢行，注意落石与尖石划伤胎壁。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -86,9 +94,13 @@
         <Placemark>
           <name>F3 🔀南峡谷支线岔口（往黑石岭/飞狐峪）</name>
           <description>可由此向南切入8.9km 100%纯非铺装南峡谷支线，爬升至1,840m后直通黑石岭/飞狐峪方向。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -105,6 +117,10 @@
         <Placemark>
           <name>F4 ⚠️南峡谷支线36.8%陡降出口</name>
           <description>南支线急降段实测短坡36.8%，挂4L低挡发动机制动缓降。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -124,9 +140,13 @@
         <Placemark>
           <name>F5 终点·飞狐径东口（衔接麻田岭/茶山线）</name>
           <description>21.3km纯非铺装飞狐径东出口，可无缝继续向东接03线（麻田岭→茶山）。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -164,9 +184,13 @@
         <Placemark>
           <name>K1 起点·西峡谷9.9km纯非铺装入口</name>
           <description>紧邻飞狐径西口，先穿9.9km纯非铺装西峡谷再绕入飞狐峪。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -183,6 +207,10 @@
         <Placemark>
           <name>K2 ⚠️西峡谷转黑石岭40.7%短陡坡</name>
           <description>实测250m短坡40.7% / 500m连续25.4%！提前切4L，雨雪天严禁硬闯。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -202,9 +230,13 @@
         <Placemark>
           <name>K3 黑石岭村（飞狐峪南段休整点）</name>
           <description>飞狐峪峡谷与马蹄梁盘山路衔接村落，可短停检查刹车与水温。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -221,9 +253,13 @@
         <Placemark>
           <name>K4 马蹄梁（高海拔爬升观景点）</name>
           <description>连续盘山拉升段制高点，风景壮阔，大风多雾注意控速。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -240,9 +276,13 @@
         <Placemark>
           <name>K5 终点·空中草原（海拔2,158m高山台地）</name>
           <description>万亩高山草甸！严禁下道碾压核心草皮，夏季防午后强雷暴大风，备保暖冲锋衣。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -280,9 +320,13 @@
         <Placemark>
           <name>C1 麻田岭村（上山补给/进山核实点）</name>
           <description>由此切入约14.7km高山纯非铺装爬升段前往茶山村；出发前打听防火卡口与小五台保护区界限。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -299,6 +343,10 @@
         <Placemark>
           <name>C2 ⚠️麻田岭上茶山41.7%短陡碎石坡</name>
           <description>实测海拔1,923m→2,037m极陡爬坡(41.7%)！干地切4L+后锁稳油上，雨泥冰雪天严禁硬爬。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -318,9 +366,13 @@
         <Placemark>
           <name>C3 茶山村（河北最高村·紧邻茶山2,524m）</name>
           <description>海拔近2,000m的高山村落，云雾与风车极美；严禁进入小五台核心保护区与轧草甸。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -337,6 +389,10 @@
         <Placemark>
           <name>C4 ⚠️茶山南降28.2%连续陡坡</name>
           <description>500m连续陡降28.2%，必须挂4L发动机制动慢降防刹车过热。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -356,9 +412,13 @@
         <Placemark>
           <name>C5 🔀茶山东脊7.2km纯非铺装风车线西口</name>
           <description>切入7.2km 100%纯非铺装高山风车巡检土路。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -375,9 +435,13 @@
         <Placemark>
           <name>C6 终点·茶山东脊风车线东口（补气点）</name>
           <description>风车非铺装段东出口，出山回柏油路补气至2.4 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>

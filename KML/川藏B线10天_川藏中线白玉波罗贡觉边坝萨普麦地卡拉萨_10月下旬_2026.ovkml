@@ -32,9 +32,13 @@
         <Placemark>
           <name>D1-1 起点·成都市区（满油+2车结伴核查）</name>
           <description>海拔500m。川藏中线10月下旬强烈建议2车同行，备齐4条285/70R17防滑链（已试装）、补胎套件、绞盘全套与手台。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -51,9 +55,13 @@
         <Placemark>
           <name>D1-2 红海子与康定机场路（4,300m·远眺贡嘎）</name>
           <description>避开折多山堵车，晴天可同框雪山倒影，防机场路早晚风吹雪。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -70,9 +78,13 @@
         <Placemark>
           <name>D1-3 塔公草原与木雅大寺（雅拉雪山正面机位）</name>
           <description>10月下旬金黄草原配雅拉雪山极其出片，附近八美墨石公园次晨顺路可拍。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -89,9 +101,13 @@
         <Placemark>
           <name>D1-4 宿·八美镇（3,500m·中线川西门户）</name>
           <description>D1过夜点，选地暖供氧+露天停车场酒店，满油补给。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -130,9 +146,13 @@
         <Placemark>
           <name>D2-1 道孚县城（3,000m·民居与彩林画廊）</name>
           <description>鲜水河谷10月下旬秋色灿烂，道孚民居极具康巴建筑特色。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -149,9 +169,13 @@
         <Placemark>
           <name>D2-2 卡萨湖观景台（G317高山海子）</name>
           <description>公路旁零绕路观景，晴天湖面倒映雪峰与秋草。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -168,9 +192,13 @@
         <Placemark>
           <name>D2-3 宿·甘孜县城（3,390m·奶龙神山日落）</name>
           <description>D2过夜点，酒店和餐饮极丰富，满油备战亚青寺与白玉。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -226,9 +254,13 @@
         <Placemark>
           <name>D3-1 亚青寺观景台（4,000m·觉姆岛全景）</name>
           <description>尊重当地宗教规矩，严禁无人机违规低飞干扰僧尼修行；提前核实景区最新开放要求。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -245,9 +277,13 @@
         <Placemark>
           <name>D3-2 宿·白玉县城（⚠️ 必满油+🔀 ALT1保通决策点）</name>
           <description>海拔3,050m。次日跨金沙江走重度非铺装进贡觉，务必满箱92号油并向当地交警/宾馆打听波罗-娘西实时通行情况！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -286,9 +322,13 @@
         <Placemark>
           <name>D4-1 金沙乡过金沙江大桥（放气点·正式入藏）</name>
           <description>备好身份证查验；过江后即面临连续悬崖盘山碎石爬坡，在此将胎压降至1.6–1.7 bar！</description>
+          <OvAttr>
+            <OvIcon>72</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -305,6 +345,10 @@
         <Placemark>
           <name>D4-2 ⚠️ 波罗寺金沙江悬崖土路段（窄崖会车高危）</name>
           <description>临崖无护栏碎石土路，弯急坡陡，切4H慢行、过盲弯必鸣笛，落石区不逗留。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -324,6 +368,10 @@
         <Placemark>
           <name>D4-3 ⚠️ 娘西乡垭口与江达-贡觉县界（碎石陡坡）</name>
           <description>10月下旬高垭口易有残雪暗冰，陡坡提前切4L，若遇大雪泥泞立刻装链。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -343,9 +391,13 @@
         <Placemark>
           <name>D4-4 宿·贡觉县城（莫洛镇·3,650m）</name>
           <description>D4过夜点，回柏油后补回2.5 bar胎压，检查轮胎胎壁与底盘护板，加满92号油。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -384,9 +436,13 @@
         <Placemark>
           <name>D5-1 贡觉南出峡谷修路提醒点</name>
           <description>藏东乡道常有边坡整治施工，保持车距避扬尘与飞石。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -403,9 +459,13 @@
         <Placemark>
           <name>D5-2 宿·察雅县城烟多镇（3,150m·低海拔回血）</name>
           <description>D5过夜点，海拔降至3,150m极利体力恢复，当晚满油。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -444,9 +504,13 @@
         <Placemark>
           <name>D6-1 马利镇（汇入G349中线核心段）</name>
           <description>由此向西正式进入G349洛隆–边坝精华廊道，路况大幅好转。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -463,9 +527,13 @@
         <Placemark>
           <name>D6-2 宿·洛隆县城（孜托镇·3,650m·满油）</name>
           <description>D6过夜点，酒店餐饮齐全，满箱92号油备战边坝冰川段。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -520,9 +588,13 @@
         <Placemark>
           <name>D7-1 硕督古镇（茶马古道历史重镇）</name>
           <description>顺路短停感受川藏茶马古道清代遗址与秋色河谷。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -539,9 +611,13 @@
         <Placemark>
           <name>D7-2 普玉村·三色湖（黑/白/黄三色神湖·4,100m）</name>
           <description>10月下旬湖水澄澈+金秋灌木+雪峰同框，藏东顶级小众机位。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -558,9 +634,13 @@
         <Placemark>
           <name>D7-3 祥格拉冰川脚下（非铺装冰川碎石终点）</name>
           <description>最后一段冰川碎石路考验底盘与AT胎，近距离震撼仰望冰舌！</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -577,9 +657,13 @@
         <Placemark>
           <name>D7-4 宿·边坝县城草卡镇（⚠️ 必满油+🔀 ALT2保通决策点）</name>
           <description>D7过夜点（3,650m）。加满92号汽油并查萨普+麦地卡雪情：晴天走D8–D9，暴雪则切ALT2穿夏贡拉山隧道直奔尼屋乡与嘉黎！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -635,9 +719,13 @@
         <Placemark>
           <name>D8-1 羊秀乡岔口（🔀 南入萨普神山 / 北去比如县）</name>
           <description>若怕当天赶不上比如县城，白嘎乡（比如杰秀大酒店）或羊秀乡亦可备选住宿。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -654,9 +742,13 @@
         <Placemark>
           <name>D8-2 萨普神山普宗沟/游客中心方向（换乘观光车）</name>
           <description>私家车停游客中心换观光车进外湖，再选当地接驳车进内湖撒木错；10月底务必16:00前出沟避黑冰。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -673,9 +765,13 @@
         <Placemark>
           <name>D8-3 萨普神山主峰与外湖方向（6,956m·正三角雪峰）</name>
           <description>海拔约4,700–4,800m，10月下旬早晚-10℃以下，备羽绒帽手套与氧气。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -692,9 +788,13 @@
         <Placemark>
           <name>D8-4 宿·比如县城（⚠️ 必满油+麦地卡最后补给城·3,980m）</name>
           <description>D8过夜点。加满80L油箱+核实麦地卡湿地当日无降雪；若降雪果断走那曲/G317保通！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -733,6 +833,10 @@
         <Placemark>
           <name>D9-1 ⚠️ 比如-嘉黎县界（进入4,800m+高寒无信号区）</name>
           <description>进入麦地卡荒野前最后检查：确认放气1.6–1.7 bar、手台通联、离线卫星图已加载。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -752,6 +856,10 @@
         <Placemark>
           <name>D9-2 ⚠️ 麦地卡湿地核心区（4,900m·严禁偏离老车辙！）</name>
           <description>国际重要高原湿地，湖泊沼泽星罗棋布；仅沿既有硬化/老车辙通行，一旦落雪遮路立刻撤出！</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -771,9 +879,13 @@
         <Placemark>
           <name>D9-3 宿·嘉黎县城阿扎镇（⚠️ 4,490m最高过夜点·选供氧房！）</name>
           <description>D9过夜点。全线最高过夜海拔，务必订弥散供氧+地暖酒店，加满92号油并核查次日嘉黎-林周段雪情。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -811,9 +923,13 @@
         <Placemark>
           <name>D10-1 林周县（黑颈鹤越冬湿地+虎头山水库秋色）</name>
           <description>10月下旬–11月初黑颈鹤集群抵达，金黄青稞田与雪山倒影极美，距拉萨仅约65km。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -830,9 +946,13 @@
         <Placemark>
           <name>D10-2 终点·拉萨布达拉宫广场（3,650m·川藏中线圆满凯旋）</name>
           <description>圆满完成川藏中线硬核穿越！选露天停车场正规酒店，彻底休整检查车辆底盘与轮胎。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -869,9 +989,13 @@
         <Placemark>
           <name>ALT1-1 昌都市区（3,240m·建议分2天在此过夜补给）</name>
           <description>藏东最大城市（距白玉约365km），酒店、4S修配、92号满油与洗车全线最全；次日南下经马利直抵洛隆。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -888,9 +1012,13 @@
         <Placemark>
           <name>ALT1-2 🔀 马利镇（汇回B线主线G349廊道）</name>
           <description>由此与B线主线D6重合，西行约48km即达洛隆县城。</description>
+          <OvAttr>
+            <OvIcon>141</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/square.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -907,9 +1035,13 @@
         <Placemark>
           <name>ALT1-3 洛隆县城（3,650m·无缝接回主线D7起点！）</name>
           <description>0m精准回归主线D7起点，次日无缝衔接硕督古镇、三色湖与边坝！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -946,9 +1078,13 @@
         <Placemark>
           <name>ALT2-1 夏贡拉山隧道（2024.09通车·终结入藏第一险冬封！）</name>
           <description>G349边坝–尼屋控制性工程，2024年9月29日正式通车，大幅提升10月底保通率。</description>
+          <OvAttr>
+            <OvIcon>84</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/subway.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00ddff</color>
               <scale>0.8</scale>
@@ -965,9 +1101,13 @@
         <Placemark>
           <name>ALT2-2 尼屋乡（3,680m·藏北江南低海拔过夜优选）</name>
           <description>若怕嘉黎4,490m高反，强烈推荐改宿尼屋乡（尼屋秘境酒店，海拔低800m！），次日一路直冲拉萨。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1004,9 +1144,13 @@
         <Placemark>
           <name>ALT3-1 那曲市（4,500m·切入G109/G6全天候保通网）</name>
           <description>藏北最大交通枢纽，满油后沿G6高速一路南下当雄直奔拉萨。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>

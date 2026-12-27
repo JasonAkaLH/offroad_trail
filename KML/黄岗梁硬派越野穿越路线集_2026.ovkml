@@ -36,11 +36,15 @@
         <Placemark>
           <name>A1 热水塘镇（温泉集结/加油补给起点）</name>
           <description>热阿线南起点，天然温泉小镇，出发前务必在此或经棚镇加满油并检查四驱/胎压/脱困装备。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -55,11 +59,15 @@
         <Placemark>
           <name>A2 很黑村（网红打卡/进山补给与向导打听点）</name>
           <description>黄岗梁脚下网红补给村。进非铺装野路前强烈建议在此向当地车友或向导核实当天林区防火卡口与积雪封路情况。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00aaff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -74,12 +82,16 @@
         <Placemark>
           <name>A3 黄岗梁主峰（海拔2029m·大兴安岭最高峰）</name>
           <description>大兴安岭之巅！冬季风大雪深、掏雪/冰雪穿越高难度核心区；西侧鞍部（43.4502, 117.3949）为西坡与南坡多条非成熟道路交汇枢纽。</description>
+          <OvAttr>
+            <OvIcon>188</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
-              <scale>0.8</scale>
+              <color>ff0d0eff</color>
+              <scale>1.0</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -93,11 +105,15 @@
         <Placemark>
           <name>A4 西坡非成熟道路出口（白音敖包南侧）</name>
           <description>约16.6公里100%纯非铺装“非成熟道路”西坡下山出口，接沙地云杉与达达线方向。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffff44cc</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -112,11 +128,15 @@
         <Placemark>
           <name>A5 白音敖包景区（沙地云杉/中转点）</name>
           <description>世界罕见原始沙地云杉保护区，西线重要节点；可由此向北无缝衔接【02 中线林海横穿】返回很黑村形成大环线。</description>
+          <OvAttr>
+            <OvIcon>69</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -157,11 +177,15 @@
         <Placemark>
           <name>B1 西麓纯非铺装林道西口</name>
           <description>从此处向东切入约24.6公里连续纯非铺装林海牧道，途经密林土路与起伏草甸，雨雪季极易泥泞陷车。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -176,9 +200,13 @@
         <Placemark>
           <name>B2 林海牧道腹地中段</name>
           <description>黄岗梁西麓原始林海牧道中段，手机信号弱，务必开启奥维离线卫星图与轨迹偏航提醒。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -195,9 +223,13 @@
         <Placemark>
           <name>B3 黄岗梁林场（森林旅游区核心）</name>
           <description>黄岗梁核心林场区，也是【03 北线硬派大穿】往阿斯哈图石林方向的起点。注意林区严禁明火与驶离车辙碾压草场。</description>
+          <OvAttr>
+            <OvIcon>69</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -214,11 +246,15 @@
         <Placemark>
           <name>B4 东段林道出口（接热阿线）</name>
           <description>约10公里林间非铺装道出口，汇入热阿线南下返回很黑村/热水塘泡温泉收官。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -259,11 +295,15 @@
         <Placemark>
           <name>C1 北坡非成熟道路东口</name>
           <description>切入约18.6公里100%纯非铺装“非成熟道路”，避开热阿线柏油路向西横穿黄岗梁北坡。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -278,11 +318,15 @@
         <Placemark>
           <name>C2 北坡非成熟道路西口</name>
           <description>北坡纯非铺装横穿出口，短距北上后再次切入草原山脊野路。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ffff44cc</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -297,11 +341,15 @@
         <Placemark>
           <name>C3 草原山脊非铺装高点</name>
           <description>开阔高原山脊非铺装土路与牧道精华段，视野极佳，冬季易有风吹雪暗雪窝。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -316,11 +364,15 @@
         <Placemark>
           <name>C4 阿斯哈图石林（北线终点/接达达线）</name>
           <description>世界地质奇观花岗岩石林，热阿线与达达线交汇处，可继续沿达达线南下或返程。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -380,11 +432,15 @@
         <Placemark>
           <name>D1 经棚镇（旗府核心大本营/满油补给）</name>
           <description>克什克腾旗旗府，修车、换雪地胎/AT胎、采购物资与加满油最全的大本营。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -399,11 +455,15 @@
         <Placemark>
           <name>D2 南坡非成熟道路东口（进山点）</name>
           <description>经棚北上后由此切入约30.7公里100%纯非铺装“非成熟道路”连续爬山直攻黄岗梁主峰。</description>
+          <OvAttr>
+            <OvIcon>72</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
+              <color>ff00aaff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -418,9 +478,13 @@
         <Placemark>
           <name>D3 南坡脊线非铺装交汇点</name>
           <description>南线两条纯非铺装“非成熟道路”交汇处（东口来路与西南贡格尔支线在此汇合北上主峰）。</description>
+          <OvAttr>
+            <OvIcon>141</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/square.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -437,11 +501,15 @@
         <Placemark>
           <name>D4 南麓非成熟路线西南口（接达达线/贡格尔）</name>
           <description>从贡格尔草原/达达线侧切入约18.4公里纯非铺装南坡穿山路的入口。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>

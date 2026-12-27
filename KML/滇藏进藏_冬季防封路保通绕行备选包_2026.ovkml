@@ -48,9 +48,13 @@
         <Placemark>
           <name>B1-1 🔀切出点·飞来寺（丙察察封山改北上G214）</name>
           <description>与原线D2终点0m衔接！若在此打听得知丙察察冬管封山，直接由此沿G214北上绕行，省去白跑察瓦龙折返。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -67,9 +71,13 @@
         <Placemark>
           <name>B1-2 盐井千年古盐田（G214午饭加加面·2,617m）</name>
           <description>澜沧江河谷千年古盐田，午饭必尝盐井加加面。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -86,6 +94,10 @@
         <Placemark>
           <name>B1-3 ⚠️红拉山垭口（4,200m+·2月防暗冰）</name>
           <description>G214滇藏线高海拔垭口，2月注意背阴弯道暗冰与阵雪。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -105,9 +117,13 @@
         <Placemark>
           <name>B1-4 芒康县城（春节保营业地暖制氧酒店·3,870m）</name>
           <description>G214汇入G318节点；若如美镇春节关店，首选芒康县城带地暖和弥散制氧的大酒店。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -124,9 +140,13 @@
         <Placemark>
           <name>B1-5 如美镇（澜沧江低海拔住宿备选·~2,650m）</name>
           <description>海拔比芒康低1,200m睡得更香，冬季出发前务必电话确认春节是否正常营业及有无暖气。</description>
+          <OvAttr>
+            <OvIcon>70</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/campfire.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -143,9 +163,13 @@
         <Placemark>
           <name>B1-6 觉巴山特长隧道（7km新隧道已通车·隧道暗控速）</name>
           <description>2024年6月已通车，10分钟避开昔日29km冬季结冰悬崖老路！隧道内偏暗且洞口防暗冰，开近光灯慢行。</description>
+          <OvAttr>
+            <OvIcon>84</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/subway.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -162,6 +186,10 @@
         <Placemark>
           <name>B1-7 ⚠️东达山垭口（5,130m·强制查防滑链·只10-15点过！）</name>
           <description>B01绕行线最高雪山垭口！2月风雪频繁、交警常查防滑链；铁骑02备齐4条285/70 R17防滑链，避开8:30前与17:30后！</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -181,9 +209,13 @@
         <Placemark>
           <name>B1-8 左贡县城（东达山除雪滞留备选住宿·3,799m）</name>
           <description>若翻东达山遇除雪排队耽误时间，直接宿左贡县城供暖酒店，绝不赶夜路走业拉山七十二拐！</description>
+          <OvAttr>
+            <OvIcon>70</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/campfire.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -200,6 +232,10 @@
         <Placemark>
           <name>B1-9 ⚠️业拉山观景台与怒江七十二拐（4,651m·严禁暗冰行车）</name>
           <description>72道发卡急弯，2月清晨/傍晚阴坡极易有黑冰！全程M挡2-3挡轻柔发动机制动，严禁急刹。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -219,9 +255,13 @@
         <Placemark>
           <name>B1-10 宿·八宿县城（冬季供暖酒店·满油·3,273m）</name>
           <description>冬季主流酒店与餐馆春节多正常营业，海拔适中；次日89km即抵然乌湖与来古冰川！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -238,9 +278,13 @@
         <Placemark>
           <name>B1-11 🔀接回原线·然乌镇（无缝回归D6看蓝冰下波密！）</name>
           <description>与原线D6 0m精准接回！沿B01b往南15.8km看2月来古蓝冰，再沿原线波密→墨脱→鲁朗→林芝→拉萨。</description>
+          <OvAttr>
+            <OvIcon>141</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/square.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -279,9 +323,13 @@
         <Placemark>
           <name>B2-1 🔀切出点·林芝八一镇（林拉高速封雪改走河谷南线）</name>
           <description>与原线D9终点0m衔接！若林拉高速长时间暴雪封闭，改南下米林走雅江河谷保通线。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -298,9 +346,13 @@
         <Placemark>
           <name>B2-2 米林市（雅江河谷补给点·~2,950m）</name>
           <description>林芝机场周边重镇，沿雅鲁藏布江继续向西。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -317,9 +369,13 @@
         <Placemark>
           <name>B2-3 朗县县城（中途午饭与92号油补给·~3,100m）</name>
           <description>林芝南线核心中转县城，适合午饭与补油。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -336,9 +392,13 @@
         <Placemark>
           <name>B2-4 加查县城（雅江中游补给点·~3,250m）</name>
           <description>途经县城，附近为藏区神湖拉姆拉措方向。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -355,9 +415,13 @@
         <Placemark>
           <name>B2-5 泽当镇/山南市区（若拆两天首选住宿·~3,560m）</name>
           <description>山南市中心，星级地暖酒店林立；若一天开516km略累可宿此，次日1.5小时轻松到拉萨。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -374,9 +438,13 @@
         <Placemark>
           <name>B2-6 🔀接回终点·拉萨市区（免翻米拉山安全抵达）</name>
           <description>与原线D10终点无缝衔接，安全抵达拉萨！</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -414,9 +482,13 @@
         <Placemark>
           <name>B3-1 🔀切出点·飞来寺（德贡封路且丙察察可通时启用）</name>
           <description>与原线D2终点0m衔接！启用前先确认察瓦龙—察隅开放，否则直接走B01线北上G214。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -433,9 +505,13 @@
         <Placemark>
           <name>B3-2 叶枝镇（澜沧江河谷南下补给·不进维西县城）</name>
           <description>沿澜沧江低海拔河谷南下途经乡镇，过镇继续南行不久即右转切入G353维福公路往碧罗雪山隧道方向。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -452,9 +528,13 @@
         <Placemark>
           <name>B3-3 ⚠️G353碧罗雪山隧道（穿山低海拔近道·核实放行时段）</name>
           <description>替代德贡孔雀山的核心穿山通道！免绕维西县城与六库省428km；冬春季出发前核实石月亮段有无施工限时放行。</description>
+          <OvAttr>
+            <OvIcon>84</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/subway.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff2233ff</color>
               <scale>0.9</scale>
@@ -471,9 +551,13 @@
         <Placemark>
           <name>B3-4 🔀石月亮乡岔口（出隧道立刻右转北上G219怒江美丽公路）</name>
           <description>关键转向点！出维福公路到达怒江边立刻右转往北去贡山/丙中洛，完全不用往南去福贡县城和泸水！</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -490,9 +574,13 @@
         <Placemark>
           <name>B3-5 贡山县城（进丙中洛前最后县城补油·~1,580m）</name>
           <description>距丙中洛仅44km，建议在此加满92号汽油。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -509,9 +597,13 @@
         <Placemark>
           <name>B3-6 🔀接回原线·丙中洛镇（无缝接回原D4丙察察前段！）</name>
           <description>与原线D3终点/D4起点0m精准接回，1天即可到位无缝衔接丙察察前段！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -531,9 +623,13 @@
         <Placemark>
           <name>S1 白马雪山等待点·奔子栏（短封宿此等除雪·2,058m）</name>
           <description>【单通道策略】白马雪山有特长隧道清雪极快；若偶遇暴雪封洞，直接宿低海拔奔子栏等2-6小时清雪放行即可，勿大绕600km。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -550,9 +646,13 @@
         <Placemark>
           <name>S2 ⚠️察隅县城·德姆拉山封山等待点（全县无西出路！）</name>
           <description>【无绕行提示】察隅全县只有东(丙察察)和北(然察/德姆拉)两条路！若成功入察隅却遇德姆拉山封山，直接在温暖县城酒店(2,360m)等1-2天抢通放行，顺游下察隅。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff2233ff</color>
               <scale>0.9</scale>
@@ -569,9 +669,13 @@
         <Placemark>
           <name>S3 ⚠️波密·扎墨公路雪崩熔断闸口（遇预警果断跳过墨脱）</name>
           <description>【无绕行提示】派墨公路未开放，进出墨脱只有扎墨公路！2月嘎隆拉雪崩高发，抵波密先查“平安墨脱”：连晴+无预警+双号才进，否则原地熔断跳过墨脱直去鲁朗/林芝！</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff2233ff</color>
               <scale>0.9</scale>
@@ -588,9 +692,13 @@
         <Placemark>
           <name>S4 鲁朗小镇·色季拉山除雪等待点（等G318清雪半天即通）</name>
           <description>【单通道策略】鲁朗至林芝仅翻色季拉山一条路，但属G318核心干道除雪极快；遇大雪宿鲁朗地暖酒店吃石锅鸡，放晴后顺拍雪后南迦巴瓦！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>

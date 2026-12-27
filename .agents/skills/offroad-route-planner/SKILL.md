@@ -96,12 +96,13 @@ or road openness.
    - `【车型专属调校】` (tire pressure targets, 4H/4L & locker timing, damper setting,
      height-bar clearance, fuel autonomy)
    - `【分季专项装备与管控】` (Winter / Spring / Summer / Autumn + fire-season/fence rules)
-3. Add categorized waypoint tags along each route using the standard icon color system:
-   - `start` (green): trailheads, deflate/re-inflate points, supply hubs
-   - `danger` (red star, `⚠️`): steep grades (`>=20%`), water/mud gullies, snow traps
-   - `junction` (purple diamond, `🔀`): bailout/shortcut forks, branch entries
-   - `warn` (yellow): villages, fencing/livestock zones, moderate ridges
-   - `scenic` (blue): viewpoints, summits, photo stops
+3. Add categorized waypoint tags along each route using the project's OvitalMap native
+   `<OvAttr><OvIcon>` system documented in [references/ovkml-spec.md](./references/ovkml-spec.md)
+   (e.g., `63` start, `119` end, `71` accommodation/basecamp, `70` camp/alt-stay, `72`
+   deflate/trailhead POI, `76` dining, `84` tunnel, `87` parking, `88` scenic viewpoint,
+   `89` visitor center/ticket gate, `93` lake/water, `69` park/forest, `102` checkpoint,
+   `124` caution/warn, `140` fork/junction, `141` merge-back, `174` red hazard star,
+   `182` town hub, `185` temple/church, `186` village, `187` bridge, `188` mountain peak).
 
 ---
 

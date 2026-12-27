@@ -43,11 +43,15 @@
         <Placemark>
           <name>M1 塞罕坝东南门售票处（棋塞线入口）</name>
           <description>主穿越线起点。由围场北下高速走S256/棋塞线进入塞罕坝国家森林公园。注意：每年约10月中旬至次年春季为森林防火封山闭园期，出发前请核实景区开放公告。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -62,11 +66,15 @@
         <Placemark>
           <name>M2 塞罕塔（东坝梁观景台）</name>
           <description>海拔约1780米，登塔可360度俯瞰塞罕坝百万亩人工林海全景。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -81,11 +89,15 @@
         <Placemark>
           <name>M3 月亮湖</name>
           <description>高山湖泊，《还珠格格》等影视剧外景地，由棋塞线转月圆线约1公里进入。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -100,11 +112,15 @@
         <Placemark>
           <name>M4 尚海纪念林（马蹄坑造林会战区）</name>
           <description>塞罕坝精神发源地，第一代务林人马蹄坑大会战落叶松功勋林。</description>
+          <OvAttr>
+            <OvIcon>69</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -119,11 +135,15 @@
         <Placemark>
           <name>M5 塞罕坝机械林场（展览馆/补给大本营）</name>
           <description>塞罕坝核心食宿、加油与补给中心，毗邻塞罕坝展览馆，也是连接西线（御道口）与主线的枢纽。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -138,11 +158,15 @@
         <Placemark>
           <name>M6 七星湖湿地公园</name>
           <description>七个高原海子连片湿地与白桦林木栈道，强烈推荐清晨拍摄晨雾。</description>
+          <OvAttr>
+            <OvIcon>69</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -157,11 +181,15 @@
         <Placemark>
           <name>M7 泰丰湖</name>
           <description>S形林海湖泊，水面平静如镜，傍晚拍日落与晚霞倒影的经典机位。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -176,11 +204,15 @@
         <Placemark>
           <name>M8 滦河源头 / 界河（塞罕坝北门）</name>
           <description>河北塞罕坝与内蒙古乌兰布统分界河，过界河桥即乌兰布统风景区南门（可无缝衔接乌兰布统穿越）。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -213,11 +245,15 @@
         <Placemark>
           <name>W1 国营御道口牧场（国家一号风景大道）</name>
           <description>西线穿越起点，承接国家一号风景大道，适合购买御道口+塞罕坝联票由西南向北纵穿。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -232,11 +268,15 @@
         <Placemark>
           <name>W2 御道口景区售票处</name>
           <description>御道口草原森林风景区检票口。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -251,11 +291,15 @@
         <Placemark>
           <name>W3 桃山湖</name>
           <description>御道口西侧高原淡水湖，草甸开阔、水鸟栖息。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -270,11 +314,15 @@
         <Placemark>
           <name>W4 大峡谷观景台（邻龟山）</name>
           <description>俯瞰御道口草原峡谷风光，西北侧即为龟山观景点。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -289,11 +337,15 @@
         <Placemark>
           <name>W5 太阳湖</name>
           <description>林海与草甸交界的高原湖泊，湖景开阔、周边度假村集中。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -308,11 +360,15 @@
         <Placemark>
           <name>W6 塞罕坝西门售票处（御克线）</name>
           <description>御道口进入塞罕坝核心区联票核验点，沿御克线向东北汇入塞罕坝机械林场。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff9900</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -345,11 +401,15 @@
         <Placemark>
           <name>E1 神龙潭景区入口</name>
           <description>隐于林海深处的高原龙形湖泊，周边松杉环抱、空气清新（邻近湖面坐标 42.4461, 117.3538）。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -364,11 +424,15 @@
         <Placemark>
           <name>E2 姜塞售票站（东北出入口）</name>
           <description>塞罕坝东北部克黄线出入口。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -383,11 +447,15 @@
         <Placemark>
           <name>E3 康熙点将台 / 亮兵台</name>
           <description>木兰秋狝历史地标与高点观景台，视野极佳，向东可继续衔接红松洼风车群方向。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00ddff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>

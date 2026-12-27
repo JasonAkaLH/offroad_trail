@@ -36,11 +36,15 @@
         <Placemark>
           <name>U1-1 乌兰布统苏木（红山军马场·满油补给大本营）</name>
           <description>乌兰布统核心食宿、加油与补给中心，进所有非铺装线前务必在此加满油并下载好奥维离线卫星图。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -55,11 +59,15 @@
         <Placemark>
           <name>U1-2 小河头（雾凇/不冻河/峡谷野路入口）</name>
           <description>冬季不冻河与雾凇核心打卡点，由此向北切入约15.4km纯非铺装峡谷土路直通盘龙峡谷。</description>
+          <OvAttr>
+            <OvIcon>72</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00aaff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -74,11 +82,15 @@
         <Placemark>
           <name>U1-3 盘龙峡谷（峡谷越野核心枢纽）</name>
           <description>乌兰布统越野穿越核心枢纽！松软沙坡、谷底涉水与林间土路交汇，可由此分叉北上U2穿沙或东进U3桦木沟。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -93,11 +105,15 @@
         <Placemark>
           <name>U1-4 公主湖（西线湖泊与穿沙中转点）</name>
           <description>丘陵环抱的高原湖泊，傍晚日落极美，也是U2浑善达克沙地线与U4西南穿沙线的西侧汇合点。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -112,11 +128,15 @@
         <Placemark>
           <name>U1-5 将军泡子</name>
           <description>古战场遗址与高原湿地湖泊，周边沙土小路连接影视基地。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ffffaa00</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -131,11 +151,15 @@
         <Placemark>
           <name>U1-6 乌兰布统影视基地（环穿收官）</name>
           <description>欧式丘陵草甸制高点，适合收官拍日落返回苏木休整。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff2233ff</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -176,9 +200,13 @@
         <Placemark>
           <name>U2-1 透风沟营子（风车阵/沙地门户）</name>
           <description>风车阵与日落机位，往北即进入南井牧区与浑善达克沙地南缘；注意观察周边牧民围栏变动。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -195,12 +223,16 @@
         <Placemark>
           <name>U2-2 南井（浑善达克沙地南缘入口·陡沙梁）</name>
           <description>硬派穿沙门户！北侧沙梁实测坡度超20%，进沙前务必将胎压降至1.2-1.4 bar，两车以上结伴通行。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ff00aaff</color>
-              <scale>0.8</scale>
+              <color>ff2233ff</color>
+              <scale>0.9</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -214,9 +246,13 @@
         <Placemark>
           <name>U2-3 浑善达克沙地西缘折返高点</name>
           <description>沙地南缘深处纯非铺装车辙高点，无手机信号，由此南下沿18km纯沙地车辙穿回公主湖北口。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -259,9 +295,13 @@
         <Placemark>
           <name>U3-1 白家窝铺（原始牧场/林海雪原秘境）</name>
           <description>盘龙峡谷以东17km纯非铺装林草穿越核心点，冬季粉雪极厚、秋色极美。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -278,9 +318,13 @@
         <Placemark>
           <name>U3-2 蛤蟆坝（经典坝上村落与河谷）</name>
           <description>摄影与越野经典地标，周边土路与河滩便道丰富，可稍作补给。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -297,9 +341,13 @@
         <Placemark>
           <name>U3-3 桦木沟林场（国家森林公园非铺装林道）</name>
           <description>密集白桦林与运材土路，严禁烟火与偏离车辙；春秋防火期注意林场卡口管控。</description>
+          <OvAttr>
+            <OvIcon>69</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -316,11 +364,15 @@
         <Placemark>
           <name>U3-4 乌兰布统南门 / 界河桥（衔接塞罕坝北门）</name>
           <description>东线99%纯非铺装林道收官出口，过界河即河北塞罕坝国家森林公园北门（滦河源头）。</description>
+          <OvAttr>
+            <OvIcon>187</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
+              <color>ff00ddff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -361,11 +413,15 @@
         <Placemark>
           <name>U4-1 五彩山（西南穿沙起点）</name>
           <description>秋季五彩林海经典高点，由此向西切入浑善达克西南沙地/多伦方向长距离野穿线。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
+              <color>ff00cc33</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -380,12 +436,16 @@
         <Placemark>
           <name>U4-2 西南沙地腹地（多伦古墓线方向）</name>
           <description>远离景区的纯荒野沙地草原腹地，全程无信号无补给，切忌单车独行，严禁驶近水泡子盐碱泥边。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
-              <scale>0.8</scale>
+              <color>ff2233ff</color>
+              <scale>0.9</scale>
             </IconStyle>
             <LabelStyle>
               <color>00ffffff</color>
@@ -399,11 +459,15 @@
         <Placemark>
           <name>U4-3 浑善达克西南沙梁</name>
           <description>沙地丘陵车辙转折点，由此向东穿回公主湖方向。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffff44cc</color>
+              <color>ff00aaff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>

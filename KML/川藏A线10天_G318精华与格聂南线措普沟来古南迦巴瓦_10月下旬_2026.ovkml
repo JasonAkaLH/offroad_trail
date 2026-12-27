@@ -32,9 +32,13 @@
         <Placemark>
           <name>D1-1 起点·成都市区（满油+试装防滑链）</name>
           <description>海拔500m。出发前确认Baja Boss A/T(285/70R17)备胎气压、四条防滑链试装无干涉、-25℃玻璃水与氧气瓶到位。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -51,9 +55,13 @@
         <Placemark>
           <name>D1-2 康定补给点（🔀 S434分岔口）</name>
           <description>海拔2,560m。在此查折多山实时路况：若堵车或雪封，右转走01b S434红海子线绕行。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -70,6 +78,10 @@
         <Placemark>
           <name>D1-3 ⚠️ 折多山垭口（4,298m·防初雪暗冰）</name>
           <description>康巴第一关，10月下旬早晚气温低于0℃，背阴弯道常现暗冰；切忌急刹，必要时切4H慢行。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -89,9 +101,13 @@
         <Placemark>
           <name>D1-4 宿·新都桥镇（金秋十里画廊·3,300m）</name>
           <description>D1过夜点（3,300m）。选弥散供氧+露天停车场酒店；10月下旬为金秋白杨巅峰，当晚加满92号汽油。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -146,11 +162,15 @@
         <Placemark>
           <name>D1b-1 鱼子西360°观景营地（4,200m·贡嘎+雅拉日落）</name>
           <description>无需换乘观光车，纯自驾直达山顶停车场（收少量清洁费）；10月下旬山顶风大极冷，务必穿厚羽绒+防风帽。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
+              <color>ff1c25ff</color>
               <scale>0.8</scale>
             </IconStyle>
             <LabelStyle>
@@ -165,9 +185,13 @@
         <Placemark>
           <name>D1b-2 红海子观景台（S434备选线核心机位）</name>
           <description>晴天拍笔架雪山倒影绝佳，绕行折多山时顺路打卡。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -209,9 +233,13 @@
         <Placemark>
           <name>D2-1 理塘县城（⚠️ 必满92号油+🔀 G318保通分岔）</name>
           <description>海拔4,014m。格聂南线无油站，务必在此加满80L油箱并核查格聂天气；若预报降雪或封卡，直走02b G318去巴塘。</description>
+          <OvAttr>
+            <OvIcon>182</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -228,6 +256,10 @@
         <Placemark>
           <name>D2-2 ⚠️ 铁匠山垭口（4,770m·格聂门户）</name>
           <description>10月下旬常现阵雪/暗冰，远观格聂群峰初露真容；垭口风大停留勿超15分钟防高反。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -247,9 +279,13 @@
         <Placemark>
           <name>D2-2a 🔀 格聂镇岔口｜进镇往下则通村</name>
           <description>由理塘驶来，留意右后方进镇过桥的小路，走伊拉卡、下则通村方向。直行向南会绕章纳村。地图将桥头约 130 m 小路标为 track，桥宽和限高未核实，按现场标志通行，遇封控勿绕杆。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -266,9 +302,13 @@
         <Placemark>
           <name>D2-2b 伊拉卡方向｜沿线观景点</name>
           <description>距镇口约 5.5 km。仅在允许停车的安全区域停靠，沿村道继续下行去下则通村。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -285,9 +325,13 @@
         <Placemark>
           <name>D2-2c 下则通村（然日卡村）</name>
           <description>距镇口约 10.3 km。导航途经点。沿村内主路往格聂之眼、乃干多方向走，慢行避让行人和牲畜，不进牧户院落。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -304,9 +348,13 @@
         <Placemark>
           <name>D2-2d 🔀 格聂之眼路口｜车行主线</name>
           <description>距镇口约 14.9 km。景点在主路东侧约 230 m，按现场指引在指定区域停车后步行参观。继续向乃千多村下坡，注意连续弯道。</description>
+          <OvAttr>
+            <OvIcon>87</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parking_lot.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -323,9 +371,13 @@
         <Placemark>
           <name>D2-3 格聂之眼（景点位置·步行到达）</name>
           <description>此点标示水潭，不作为车行导航点。按现场开放范围走指定步道，不穿越围栏或碾压草甸。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -342,6 +394,10 @@
         <Placemark>
           <name>D2-3a 🔀 乃千多村（乃干多村）｜接回原线</name>
           <description>距镇口约 17.0 km。在村口接回 S459/S460，向西经冷达往则巴村，距原 D2 终点约 10.9 km。</description>
+          <OvAttr>
+            <OvIcon>167</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
@@ -361,9 +417,13 @@
         <Placemark>
           <name>D2-4 宿·则巴村（直面6,174.5m格聂主峰·3,880m）</name>
           <description>D2过夜点。选西窗雪/海蒂与木屋等带地暖供氧正规民宿，推窗拍格聂主峰日落与次日日照金山。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -380,11 +440,15 @@
         <Placemark>
           <name>D2-5 格聂神山主峰（格聂峰·6,174.5 m）</name>
           <description>山峰位置参考点，位于则巴村住宿标记西北方，直线距离约 8.6 km。仅供辨认山峰方位，请勿设为行车途经点。坐标取自 OpenStreetMap 节点 2363155664，高程采用自然资源部、国家林草局 2023 年公告。</description>
+          <OvAttr>
+            <OvIcon>188</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
-              <color>ffffaa00</color>
+              <color>ff0d0eff</color>
               <scale>1.0</scale>
             </IconStyle>
             <LabelStyle>
@@ -419,9 +483,13 @@
         <Placemark>
           <name>D2b-1 海子山姊妹湖观景台（G318保通线亮点）</name>
           <description>G318标志性冰川海子，放弃格聂南线时的绝佳视觉补偿。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -462,9 +530,13 @@
         <Placemark>
           <name>D2c-1 🔀 冷达岔口｜新冷古寺支线起点</name>
           <description>从乃千多村往则巴村约 4.91 km，在此向右走新冷古寺方向。返程回到本点，接回 D2 往则巴村。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -481,9 +553,13 @@
         <Placemark>
           <name>D2c-2 冷达保护管理站旁｜确认放行</name>
           <description>距岔口 1.04 km。标在车道上，距管理站约 10 m。核对准入、防火及施工管制，未获准请原路返回。</description>
+          <OvAttr>
+            <OvIcon>102</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/police.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -500,9 +576,13 @@
         <Placemark>
           <name>D2c-3 虎皮坝｜沿村道慢行</name>
           <description>距岔口 3.61 km。沿现有道路通行，留意行人和牲畜，不驶入草甸。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -519,9 +599,13 @@
         <Placemark>
           <name>D2c-4 🔀 摩托车道岔口｜沿新寺车道走</name>
           <description>距岔口 4.09 km。保持在通往新冷古寺的车道上，不进摩托车道或老寺方向步道。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -538,6 +622,10 @@
         <Placemark>
           <name>D2c-5 ⚠️ 寺前小桥｜核对宽度和冰情</name>
           <description>距岔口 4.32 km。桥前确认限载、宽度和来车，留意积冰和水毁。无法通行请退回，勿下河绕行。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -557,9 +645,13 @@
         <Placemark>
           <name>D2c-6 新冷古寺停车场入口附近｜车行终点</name>
           <description>距岔口 4.61 km。车行轨迹止于门外道路，距地图入口约 4 m。服从现场停车指引，勿在门前堵路。参观后原路返回。</description>
+          <OvAttr>
+            <OvIcon>87</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/parking_lot.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -576,9 +668,13 @@
         <Placemark>
           <name>D2c-7 新冷古寺（新冷谷寺）｜寺院位置</name>
           <description>寺院建筑位置，距车行终点直线约 190 m。仅供辨认，停车后按现场开放路线步行参观，勿将车辆导航至寺院内部。</description>
+          <OvAttr>
+            <OvIcon>185</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -617,9 +713,13 @@
         <Placemark>
           <name>D3-1 夯达营地（非铺装河谷碎石起点·放气点）</name>
           <description>格聂南线最美草原峡谷营地，此后进入连续碎石炮弹坑，将胎压降至1.7–1.8 bar。</description>
+          <OvAttr>
+            <OvIcon>72</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -636,9 +736,13 @@
         <Placemark>
           <name>D3-2 格木村（格聂西段腹地补给/信号极弱区）</name>
           <description>村落周边限速礼让牛羊，过村后向西强攀扎瓦拉垭口，提前确认离线地图。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -655,6 +759,10 @@
         <Placemark>
           <name>D3-3 ⚠️ 扎瓦拉垭口（~4,950m·全段最陡冰雪险关）</name>
           <description>格聂南线最高风口，10月下旬背阴面易结厚暗冰，必要时停车装链切4H/4L；下巴塘连续急降务必M挡控速！</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -674,9 +782,13 @@
         <Placemark>
           <name>D3-4 宿·巴塘县城（低海拔回血大本营·2,580m）</name>
           <description>D3–D4连住两晚（海拔仅2,580m，水果丰富温润舒适），回柏油立刻补胎压至2.5 bar并加满92号油。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -715,9 +827,13 @@
         <Placemark>
           <name>D4-1 措拉镇岔口（右转进入措普沟）</name>
           <description>离开G318拐入措普沟专线，前往游客中心购买自驾畅游票。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -734,9 +850,13 @@
         <Placemark>
           <name>D4-2 茶洛乡·热坑地热温泉群（自驾顺路打卡）</name>
           <description>10月下旬深秋低温下热泉蒸腾极其震撼，可顺路体验高原温泉煮鸡蛋。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -753,9 +873,13 @@
         <Placemark>
           <name>D4-3 措普湖与措普寺（4,100m·雪山彩林湖泊）</name>
           <description>扎金甲博神山下碧蓝圣湖+金秋彩林，15:30前需开始返程下回巴塘避开夜路。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -794,9 +918,13 @@
         <Placemark>
           <name>D5-1 ⚠️ 海通沟敏感段入口（芒康方向·防落石坑洼）</name>
           <description>地质脆弱段，清晨通过最稳妥，行车勿超速、落石区严禁停车拍照。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -813,9 +941,13 @@
         <Placemark>
           <name>D5-2 芒康县城（滇藏/川藏交汇·补给点）</name>
           <description>海拔3,870m，G214与G318交汇处，可在此休整午餐、补油并查询东达山实时雪情。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -832,9 +964,13 @@
         <Placemark>
           <name>D5-3 觉巴山隧道（2024新通车·7km畅通）</name>
           <description>西藏最长单洞双向公路隧道，彻底绕开昔日29km悬崖险盘山，进洞开近光灯控速。</description>
+          <OvAttr>
+            <OvIcon>84</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/subway.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00ddff</color>
               <scale>0.8</scale>
@@ -851,6 +987,10 @@
         <Placemark>
           <name>D5-4 ⚠️ 东达山垭口（5,130m·全线最高垭口！）</name>
           <description>10月下旬风雪暗冰高发！务必在中午11:00–15:30化冰时段通过，备齐氧气与防滑链。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -870,9 +1010,13 @@
         <Placemark>
           <name>D5-5 宿·左贡县城（3,780m·供氧酒店）</name>
           <description>D5过夜点，选正规供氧酒店+地面停车场，晚间补满油。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -911,9 +1055,13 @@
         <Placemark>
           <name>D6-1 业拉山垭口（4,658m·怒江72拐顶部起点）</name>
           <description>翻越垭口即进入著名的怒江72拐连续急降段；10月下旬尽量上午10:00后通过避清晨暗冰。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -930,6 +1078,10 @@
         <Placemark>
           <name>D6-2 怒江72拐全景观景台（业拉山观景台·俯拍之字天路）</name>
           <description>俯拍怒江72拐全景最经典正规观景台，可安全停车拍照或合规航拍。</description>
+          <OvAttr>
+            <OvIcon>58</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
@@ -949,6 +1101,10 @@
         <Placemark>
           <name>D6-3 ⚠️ 怒江72拐峡谷观景台（发卡弯核心急降·M挡2-3挡）</name>
           <description>怒江72拐发卡弯密集核心段，垂直急降近1,900m！铁骑02带钢杠绞盘+重胎务必全程M挡2–3挡发动机制动，严防刹车热衰。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -968,6 +1124,10 @@
         <Placemark>
           <name>D6-4 ⚠️ 怒江大桥（怒江72拐谷底终点·严禁停车拍照）</name>
           <description>海拔约2,740m，怒江72拐终点。桥梁及周边属管控区，严禁停车、严禁拍照或起飞无人机！</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -987,9 +1147,13 @@
         <Placemark>
           <name>D6-5 八宿县城（3,260m·午餐满油站）</name>
           <description>必在此加满92号汽油，备战来古冰川与波密段。</description>
+          <OvAttr>
+            <OvIcon>76</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/dining.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -1006,9 +1170,13 @@
         <Placemark>
           <name>D6-6 安久拉山垭口（4,468m·怒江/雅江分水岭）</name>
           <description>过垭口即见然乌湖冰川河谷风光，防高风阵雪。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -1025,9 +1193,13 @@
         <Placemark>
           <name>D6-7 宿·然乌镇/然乌湖（3,900m·深秋碧水倒影）</name>
           <description>D6过夜点，10月下旬然乌湖彻底褪去夏季泥沙、变回清澈碧蓝，拍雪山彩林日落与晨雾最佳！</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1083,9 +1255,13 @@
         <Placemark>
           <name>D7-1 来古冰川游客中心（换观光车观万年冰川群）</name>
           <description>门票+观光车约210元，开放约08:30–17:30；10月下旬湖未封冻不可上冰，但冰川+深秋色彩极美。</description>
+          <OvAttr>
+            <OvIcon>89</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/info.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1102,9 +1278,13 @@
         <Placemark>
           <name>D7-2 米堆冰川岔口（可选顺路加游）</name>
           <description>距G318仅6km，若时间宽裕可顺路打卡米堆村田园秋色+冰川。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -1121,9 +1301,13 @@
         <Placemark>
           <name>D7-3 宿·波密县城（2,720m·森林氧吧回血）</name>
           <description>D7过夜点，酒店丰富、海拔舒适，满油补给。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -1162,9 +1346,13 @@
         <Placemark>
           <name>D8-1 古乡湖与岗云杉林入口（金秋绝美倒影）</name>
           <description>10月下旬帕隆藏布与古乡湖秋林巅峰，顺路停车轻松打卡。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1181,9 +1369,13 @@
         <Placemark>
           <name>D8-2 通麦特大桥（天险变通途）</name>
           <description>快速通过大桥隧道群，注意限速与隧道灯光。</description>
+          <OvAttr>
+            <OvIcon>187</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00ddff</color>
               <scale>0.8</scale>
@@ -1200,9 +1392,13 @@
         <Placemark>
           <name>D8-3 宿·鲁朗国际旅游小镇（3,330m·石锅鸡+秋林）</name>
           <description>D8过夜点，距色季拉垭口仅30km，抢占次日清晨南迦巴瓦第一机位。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -1241,9 +1437,13 @@
         <Placemark>
           <name>D9-1 色季拉山垭口（4,559m·南迦巴瓦第一机位）</name>
           <description>10月下旬晴天率极高，清晨7:00–9:00云雾最少，正面远眺南迦巴瓦主峰。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1260,9 +1460,13 @@
         <Placemark>
           <name>D9-2 林芝八一镇（2,990m·午餐+满油+检修点）</name>
           <description>藏东南最大补给城，建议加满92号汽油，然后经岗派公路直奔大峡谷北岸索松村。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -1279,9 +1483,13 @@
         <Placemark>
           <name>D9-3 宿·索松村（2,950m·自驾直达·免边防证！）</name>
           <description>D9过夜点。大峡谷北岸私家车可直达，10月下旬傍晚与次晨近距离独享南迦巴瓦日照金山+雅江彩林。</description>
+          <OvAttr>
+            <OvIcon>71</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ranger_station.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -1319,6 +1527,10 @@
         <Placemark>
           <name>D10-1 🔀 百巴高速口（可选切入10b巴松措支线）</name>
           <description>下高速单程约42km即达5A巴松措，10月下旬碧湖红林极美，可当天加游或拆1晚宿结巴村。</description>
+          <OvAttr>
+            <OvIcon>167</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
@@ -1338,9 +1550,13 @@
         <Placemark>
           <name>D10-2 米拉山隧道（4,750m·全天候保通）</name>
           <description>5.7km特长隧道免翻老垭口，隧道限速80 km/h，洞口防10月底降雪薄冰。</description>
+          <OvAttr>
+            <OvIcon>84</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/subway.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00ddff</color>
               <scale>0.8</scale>
@@ -1357,9 +1573,13 @@
         <Placemark>
           <name>D10-3 终点·拉萨布达拉宫广场（3,650m·圆满收官）</name>
           <description>圆满抵达拉萨！选露天地面停车场正规酒店，安心休整逛大昭寺/八廓街。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -1396,9 +1616,13 @@
         <Placemark>
           <name>D10b-1 巴松措景区（湖心岛+结巴村·3,480m）</name>
           <description>10月下旬秋色最浓郁，开放约09:30–18:30（约17:00停止入园），可住结巴村慢游。</description>
+          <OvAttr>
+            <OvIcon>93</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/water.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>

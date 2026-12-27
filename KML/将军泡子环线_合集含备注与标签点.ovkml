@@ -38,9 +38,13 @@
         <Placemark>
           <name>01 起点·将军泡子北口（放气集结点）</name>
           <description>km 0.0｜进沙前必放气：铁骑02(285/70 R17 KO2)放至1.3–1.5 bar（夏干沙1.2–1.3 bar），切4H，科曼氮减调软2–3格，开启奥维轨迹偏航提醒。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -57,9 +61,13 @@
         <Placemark>
           <name>02 前段沙梁高密区（连续穿沙）</name>
           <description>km 2.2｜前9km集中分布约7km纯沙地/沙丘，保持匀速惯性过沙梁，切忌半坡急停或原地猛轰油门刨坑。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00ddff</color>
               <scale>0.8</scale>
@@ -76,9 +84,13 @@
         <Placemark>
           <name>03 陡沙梁连续起伏段（450m平均坡9.8%）</name>
           <description>km 7.8｜高频“过山车”连续沙坡区，前方800m即全线最陡27.5%沙坡，提前控速选线。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -95,6 +107,10 @@
         <Placemark>
           <name>04 ⚠️全线最险·27.5%短陡沙坡</name>
           <description>km 8.6｜实测约15.4°陡沙坡！下坡切4L善用发动机制动，雨雪天极滑、冬季易藏暗雪坑，严禁单车硬冲。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -114,6 +130,10 @@
         <Placemark>
           <name>05 ⚠️低洼湿沟探底点（全线最低1,475m）</name>
           <description>km 9.1｜全线最低谷、距水系仅43m！雨后易成盐碱泥塘，冬季易藏深雪窝或薄冰壳，车下沟前必须先人下去探底。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -133,9 +153,13 @@
         <Placemark>
           <name>06 盘龙峡谷南麓观景休整点</name>
           <description>km 12.8｜北侧约1.5km即盘龙峡谷核心区，地势相对开阔，适合短停检查胎压、油温与底盘状态。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -152,9 +176,13 @@
         <Placemark>
           <name>07 🔀中线分岔口（应急撤出/抄近道）</name>
           <description>km 13.3｜0m无缝衔接「将军泡子环线-中线(10.7km)」！若前方五彩坡/刘家地遇新围栏封路、深雪或时间紧张，可由此向南切出撤离。</description>
+          <OvAttr>
+            <OvIcon>140</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/open-diamond.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffff44cc</color>
               <scale>0.8</scale>
@@ -171,9 +199,13 @@
         <Placemark>
           <name>08 五彩坡观景打卡点</name>
           <description>km 16.5｜东侧250m即五彩坡，9月下旬–10月初秋色巅峰、冬季雪坡出片；沿车辙停靠，严禁碾压草场。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -190,9 +222,13 @@
         <Placemark>
           <name>09 刘家地牧点（注意围栏减速）</name>
           <description>km 17.6｜东侧174m为村落牧点，周边牧民铁丝网、牛羊马群较多，请减速礼让、严禁破坏围栏。</description>
+          <OvAttr>
+            <OvIcon>186</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -209,9 +245,13 @@
         <Placemark>
           <name>10 全线最高点视野台（1,563m）</name>
           <description>km 18.6｜环线制高点，视野开阔可俯瞰丘陵草甸与远山，适合拍照与车队手台通联点名。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -228,9 +268,13 @@
         <Placemark>
           <name>11 终点·小河头/百杆坑（补气回主路）</name>
           <description>km 24.5｜紧邻小河头（冬季不冻河/雾凇打卡点），出野路汇入柏油主路前务必用双缸气泵将胎压打回2.4–2.5 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -271,9 +315,13 @@
         <Placemark>
           <name>M1 起点·接主环线北段分岔</name>
           <description>km 0.0｜0m无缝衔接「将军泡子环线」km13.3，由此向西南切入10.7km草原沟谷野车辙（沙地极少，适合抄近道或应急撤出）。</description>
+          <OvAttr>
+            <OvIcon>63</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>
@@ -290,6 +338,10 @@
         <Placemark>
           <name>M2 ⚠️湿沟1号探底点+唯一小沙地</name>
           <description>km 0.8｜距水系仅23m且紧接0.3km唯一小片沙地！雨后防暗泥、冬季防深雪窝/薄冰，下沟前务必先探底。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -309,9 +361,13 @@
         <Placemark>
           <name>M3 全线最高点观景脊（1,526m）</name>
           <description>km 3.4｜中线制高点，视野通透，方便提前观察前方草原沟谷车辙与牧民围栏走向。</description>
+          <OvAttr>
+            <OvIcon>88</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ffffaa00</color>
               <scale>0.8</scale>
@@ -328,6 +384,10 @@
         <Placemark>
           <name>M4 ⚠️湿沟2号最低谷探底点（1,480m）</name>
           <description>km 5.0｜全线最低谷、距水系仅36m！极易积水/翻浆/积深雪，必须探路确认底质承载力后再通行。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -347,6 +407,10 @@
         <Placemark>
           <name>M5 ⚠️出沟16.4%短陡坡</name>
           <description>km 5.4｜过湿沟2号后紧接中线最陡爬坡（16.4%），提前切4L稳油冲出，雨雪天防泥滑侧溜。</description>
+          <OvAttr>
+            <OvIcon>174</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href></Icon>
@@ -366,9 +430,13 @@
         <Placemark>
           <name>M6 林缘草甸过渡段（防暗坑围栏）</name>
           <description>km 6.7｜贴近小片林缘，夏秋草深注意暗坑暗石，严守老车辙不压新草皮、遇围栏绕行。</description>
+          <OvAttr>
+            <OvIcon>124</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00aaff</color>
               <scale>0.8</scale>
@@ -385,9 +453,13 @@
         <Placemark>
           <name>M7 终点·野鸭湖东北出线口</name>
           <description>km 10.7｜往西南约2km即野鸭湖/乌兰布统腹地；汇入铺装主路后别忘了把胎压打回2.4–2.5 bar。</description>
+          <OvAttr>
+            <OvIcon>119</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
-              <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+              <Icon><href>http://maps.google.com/mapfiles/kml/shapes/sunny.png</href></Icon>
               <hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
               <color>ff00cc33</color>
               <scale>0.8</scale>

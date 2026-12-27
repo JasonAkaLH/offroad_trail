@@ -28,12 +28,28 @@ OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 OPEN_METEO_ELEV_URL = "https://api.open-meteo.com/v1/elevation"
 
 ICON_MAP = {
-    "start":    ("ff00cc33", "http://maps.google.com/mapfiles/kml/paddle/grn-circle.png", "0.8"),
-    "danger":   ("ff2233ff", "http://maps.google.com/mapfiles/kml/paddle/red-stars.png", "0.9"),
-    "warn":     ("ff00aaff", "http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png", "0.8"),
-    "junction": ("ffff44cc", "http://maps.google.com/mapfiles/kml/paddle/purple-diamond.png", "0.8"),
-    "scenic":   ("ffffaa00", "http://maps.google.com/mapfiles/kml/paddle/blu-circle.png", "0.8"),
-    "info":     ("ff00ddff", "http://maps.google.com/mapfiles/kml/paddle/wht-circle.png", "0.8"),
+    "start":    ("63",  "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/horsebackriding.png", "0.8"),
+    "end":      ("119", "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/sunny.png", "0.8"),
+    "stay":     ("71",  "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/ranger_station.png", "0.8"),
+    "camp":     ("70",  "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/campfire.png", "0.8"),
+    "deflate":  ("72",  "ff00aaff", "http://maps.google.com/mapfiles/kml/shapes/poi.png", "0.8"),
+    "dining":   ("76",  "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/dining.png", "0.8"),
+    "tunnel":   ("84",  "ff00ddff", "http://maps.google.com/mapfiles/kml/shapes/subway.png", "0.8"),
+    "parking":  ("87",  "ff00cc33", "http://maps.google.com/mapfiles/kml/shapes/parking_lot.png", "0.8"),
+    "scenic":   ("88",  "ffffaa00", "http://maps.google.com/mapfiles/kml/shapes/flag.png", "0.8"),
+    "info":     ("89",  "ffffaa00", "http://maps.google.com/mapfiles/kml/shapes/info.png", "0.8"),
+    "water":    ("93",  "ffffaa00", "http://maps.google.com/mapfiles/kml/shapes/water.png", "0.8"),
+    "park":     ("69",  "ffffaa00", "http://maps.google.com/mapfiles/kml/shapes/parks.png", "0.8"),
+    "police":   ("102", "ff00aaff", "http://maps.google.com/mapfiles/kml/shapes/police.png", "0.8"),
+    "warn":     ("124", "ff00aaff", "http://maps.google.com/mapfiles/kml/shapes/caution.png", "0.8"),
+    "junction": ("140", "ffff44cc", "http://maps.google.com/mapfiles/kml/shapes/open-diamond.png", "0.8"),
+    "merge":    ("141", "ffff44cc", "http://maps.google.com/mapfiles/kml/shapes/square.png", "0.8"),
+    "danger":   ("174", "ff2233ff", "http://maps.google.com/mapfiles/kml/paddle/red-stars.png", "0.9"),
+    "city":     ("182", "ff00cc33", "http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png", "0.8"),
+    "temple":   ("185", "ffffaa00", "http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png", "0.8"),
+    "village":  ("186", "ff00aaff", "http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png", "0.8"),
+    "bridge":   ("187", "ff00ddff", "http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png", "0.8"),
+    "peak":     ("188", "ff0d0eff", "http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png", "1.0"),
 }
 
 
@@ -382,10 +398,14 @@ def render_line_pm(name, desc, color, width, coords):
 
 
 def render_point_pm(name, lat, lon, desc, kind):
-    ic, ih, sc = ICON_MAP.get(kind, ICON_MAP["scenic"])
+    ov_id, ic, ih, sc = ICON_MAP.get(kind, ICON_MAP["scenic"])
     return f"""        <Placemark>
           <name>{escape(name)}</name>
           <description>{escape(desc)}</description>
+          <OvAttr>
+            <OvIcon>{ov_id}</OvIcon>
+            <OvIconNum>0</OvIconNum>
+          </OvAttr>
           <Style>
             <IconStyle>
               <Icon><href>{ih}</href></Icon>
